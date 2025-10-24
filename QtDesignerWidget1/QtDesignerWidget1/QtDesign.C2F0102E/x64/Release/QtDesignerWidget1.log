@@ -1,0 +1,87 @@
+﻿   Qt/MSBuild: 3.4.1.0
+  Reading Qt configuration (D:/QT/6.8.3/msvc2022_64/bin/qmake)
+   Qt: 6.8.3
+  uic ..\UI.ui
+  moc QtDesignerWidget1.h
+  moc ModalAnimationDialog.h
+  moc QtDesignerWidget1Plugin.h
+  BridgeCalculator.cpp
+  DiagramWidget.cpp
+  ModalAnimationDialog.cpp
+  PointLoadParser.cpp
+  QtDesignerWidget1.cpp
+  QtDesignerWidget1_Actions.cpp
+  QtDesignerWidget1_IO.cpp
+  QtDesignerWidget1_Render.cpp
+  QtDesignerWidget1_UI.cpp
+  SectionOptimizer.cpp
+  main.cpp
+  QtDesignerWidget1Plugin.cpp
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x46 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x49 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x53 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x56 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x58 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x59 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x89 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x8a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x8b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x8c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x8f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x91 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x92 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x94 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x98 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0xc5 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0xc6 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0xc7 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0xc8 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0xc9 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0xcb 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0xcc 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0xd0 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0xd1 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0xd3 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0xd6 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0xd9 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0xda 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x100 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x102 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x106 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x107 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x10f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x110 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x113 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x116 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x119 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x170 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x174 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x177 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x178 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x179 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x17a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x17b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x196 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x198 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x19c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x19e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x19f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x1a1 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x1a7 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x1aa 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\main.cpp(1,1): warning C4828: 文件包含在偏移 0x1ab 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\QtDesignerWidget1_Render.cpp(187,57): warning C4305: “参数”: 从“int”到“char”截断
+D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\QtDesignerWidget1_Render.cpp(187,57): warning C4309: “参数”: 截断常量值
+  moc_QtDesignerWidget1.cpp
+  moc_ModalAnimationDialog.cpp
+  moc_QtDesignerWidget1Plugin.cpp
+    正在创建库 D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\x64\Release\QtDesignerWidget1.lib 和对象 D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\x64\Release\QtDesignerWidget1.exp
+  正在生成代码
+  Previous IPDB not found, fall back to full compilation.
+  All 1684 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  已完成代码的生成
+  QtDesignerWidget1.vcxproj -> D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\x64\Release\QtDesignerWidget1.exe

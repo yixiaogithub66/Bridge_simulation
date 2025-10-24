@@ -1,0 +1,10 @@
+﻿   Qt/MSBuild: 3.4.1.0
+  Reading Qt configuration (D:/QT/6.8.3/msvc2022_64/bin/qmake)
+   Qt: 6.8.3
+  moc QtDesignerWidget1.h
+  QtDesignerWidget1.cpp
+  QtDesignerWidget1Plugin.cpp
+  moc_QtDesignerWidget1Plugin.cpp
+  moc_QtDesignerWidget1.cpp
+    正在创建库 D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\x64\Debug\QtDesignerWidget1.lib 和对象 D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\x64\Debug\QtDesignerWidget1.exp
+  QtDesignerWidget1.vcxproj -> D:\HuaweiMoveData\Users\yixiao\Desktop\big_object\QtDesignerWidget1\x64\Debug\QtDesignerWidget1.dll
